@@ -16,6 +16,41 @@ export const fasciaSoffit = {
     ['Pests or open holes', 'Wasps, birds, squirrels, or bats use gaps in soffit and fascia. Look for chewed wood, nests, droppings, or daylight at the eaves.'],
     ['Water inside or in the attic', 'Stains on the soffit underside, a musty smell, or damp insulation near the eaves can mean the overhang is no longer keeping rain out.'],
   ],
+  costs: {
+    heading: 'What fascia and soffit repair costs',
+    intro:
+      'Every figure in this section is a published average from a third-party source, not a quote from Chaffee Exteriors. A free inspection gives the real price for your roofline.',
+    figures: [
+      {
+        title: 'Arkansas typical repair',
+        amount: 'About $1,485, with a range of about $664 to $2,009.',
+        sourceLabel: 'Koira state estimate',
+        href: 'https://www.koira.ai/costs/fascia-and-soffit-repair',
+      },
+      {
+        title: 'Small, localized repair',
+        amount: '$225 to $600.',
+        sourceLabel: 'Fixr, via SidingProMatch',
+        href: 'https://sidingpromatch.com/blog/soffit-and-fascia-replacement-cost/',
+      },
+      {
+        title: 'Replacing fascia and soffit together',
+        amount: '$9 to $34 per linear foot, or $900 to $6,800 for the 100 to 200 feet most homes have.',
+        sourceLabel: 'HomeGuide, via Calc My Roof',
+        href: 'https://calcmyroof.com/cost/soffit-and-fascia-cost/',
+      },
+      {
+        title: 'Fascia alone or soffit alone',
+        amount: 'Fascia alone: $5 to $12 per foot. Soffit alone: $4 to $22 per foot.',
+        sourceLabel: 'HomeGuide, via Calc My Roof',
+        href: 'https://calcmyroof.com/cost/soffit-and-fascia-cost/',
+      },
+    ],
+    drivers:
+      'Price moves with length; material, wood versus aluminum or vinyl; rot behind the board or in the rafter tails; and gutters coming off and going back up.',
+    close:
+      'A free inspection gives the real price. Call or send the form and we will look at the wood. Chaffee keeps one residential job at or under $1,999. That is our job-size rule, not one of these published averages.',
+  },
   faqs: [
     [
       'Is this fascia or soffit damage, or a gutter problem?',
@@ -35,7 +70,7 @@ export const fasciaSoffit = {
     ],
     [
       'What does fascia and soffit repair cost?',
-      'We have not published a Chaffee price for fascia or soffit work. Typical cost depends on how many feet are damaged, height, material, and whether the gutter has to come down. That typical range is not a quote. We confirm a written price after we see the work. One residential job stays at or under $1,999.',
+      'A published average for fascia and soffit repair in Arkansas is about $1,485, with a range of about $664 to $2,009, according to the Koira state estimate. That figure is a published average, not a quote. A free inspection gives the real price. One residential job stays at or under $1,999.',
     ],
     [
       'Do you have reviews or job photos for this work?',
