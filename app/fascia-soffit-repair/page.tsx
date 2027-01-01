@@ -85,7 +85,7 @@ export default function FasciaSoffitPage() {
                 Chaffee Exteriors is owner-operated in Fort Smith. Gutter repair already includes a check of the fascia, because a hanger cannot hold in rotten wood.
               </p>
               <p style={{marginTop: 18}}>
-                We explain the scope, confirm a written price before work starts, and stay inside the same rule as our other residential work: one job at or under $1,999. We do not split a project to get around that.
+                We explain the scope and confirm a written price before work starts.
               </p>
               <p style={{marginTop: 18}}>
                 Related:{' '}
@@ -116,7 +116,7 @@ export default function FasciaSoffitPage() {
               . Those figures are not a quote.
             </p>
             <p style={{marginTop: 16}}>
-              That typical cost is not a quote. We confirm a written price after we see the work. One residential job stays at or under $1,999.
+              We confirm a written price after we see the work.
             </p>
             <a className="text-link" href="#estimate" style={{marginTop: 20}}>
               Call or send the form <span>↗</span>
