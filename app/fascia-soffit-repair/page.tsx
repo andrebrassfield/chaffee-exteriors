@@ -85,7 +85,7 @@ export default function FasciaSoffitPage() {
                 Chaffee Exteriors is owner-operated in Fort Smith. Gutter repair already includes a check of the fascia, because a hanger cannot hold in rotten wood.
               </p>
               <p style={{marginTop: 18}}>
-                We explain the scope, confirm a written price before work starts, and stay inside the same rule as our other residential work: one job at or under $1,999. We do not split a project to get around that.
+                We explain the scope and confirm a written price before work starts.
               </p>
               <p style={{marginTop: 18}}>
                 Related:{' '}
@@ -107,13 +107,46 @@ export default function FasciaSoffitPage() {
           </div>
           <div className="panel">
             <span className="eyebrow">TYPICAL COST</span>
-            <h3 style={{marginTop: 20, fontSize: 36}}>No published price yet.</h3>
+            <h3 style={{marginTop: 20, fontSize: 36}}>Written price after a free inspection.</h3>
             <p style={{marginTop: 20}}>
-              Typical cost for fascia and soffit repair depends on length, height, material, and how much wood is damaged. We do not have a confirmed typical range from Chaffee jobs to publish here.
+              Chaffee Exteriors gives a written price after a free inspection. Third-party published averages are in{' '}
+              <a className="text-link" href="#costs">
+                What fascia and soffit repair costs
+              </a>
+              . Those figures are not a quote.
             </p>
             <p style={{marginTop: 16}}>
-              That typical cost is not a quote. We confirm a written price after we see the work. One residential job stays at or under $1,999.
+              We confirm a written price after we see the work.
             </p>
+            <a className="text-link" href="#estimate" style={{marginTop: 20}}>
+              Call or send the form <span>↗</span>
+            </a>
+          </div>
+        </section>
+
+        <section className="container section" id="costs">
+          <span className="eyebrow">PUBLISHED AVERAGES</span>
+          <h2 style={{marginTop: 20}}>{page.costs.heading}</h2>
+          <p style={{marginTop: 20, maxWidth: '62ch'}}>{page.costs.intro}</p>
+          <div className="grid-two" style={{marginTop: 36}}>
+            {page.costs.figures.map((figure) => (
+              <div className="panel" key={figure.title}>
+                <span className="eyebrow">Published average, not a quote</span>
+                <h3 style={{marginTop: 16}}>{figure.title}</h3>
+                <p style={{marginTop: 16}}>{figure.amount}</p>
+                <p style={{marginTop: 16}}>
+                  Source:{' '}
+                  <a className="text-link" href={figure.href} rel="noopener noreferrer" target="_blank">
+                    {figure.sourceLabel} <span>↗</span>
+                  </a>
+                </p>
+              </div>
+            ))}
+          </div>
+          <div className="panel" style={{marginTop: 36}}>
+            <h3>What moves the price</h3>
+            <p style={{marginTop: 16}}>{page.costs.drivers}</p>
+            <p style={{marginTop: 16}}>{page.costs.close}</p>
             <a className="text-link" href="#estimate" style={{marginTop: 20}}>
               Call or send the form <span>↗</span>
             </a>
