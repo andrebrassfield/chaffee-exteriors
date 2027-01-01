@@ -6,6 +6,7 @@ for(const service of Object.keys(serviceNames) as (keyof typeof serviceNames)[])
 assert.deepEqual(estimate('guards',1,1),{low:null,high:null,custom:true});
 assert.equal(estimate('guards',1,1,true).high,2112);
 assert.equal(estimate('roof',3,0).custom,true);
+assert.equal(estimate('fascia',1,0).custom,true);
 assert.equal(estimate('cleaning',0,0).custom,true);
 assert.deepEqual(estimate('cleaning',1,0),{low:149,high:164,custom:false});
 console.log('Pricing checks passed: all services, sizes, floors, cap and flag behavior.');

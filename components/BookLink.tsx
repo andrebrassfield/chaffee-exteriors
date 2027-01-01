@@ -22,11 +22,14 @@ export function bookUrlForPath(pathname: string) {
 }
 
 export function bookUrlForService(service: Service) {
-  if (service === 'roof') return null;
+  if (service === 'roof' || service === 'fascia') return null;
   return site.BOOKING_BY_SERVICE[service];
 }
 
 export function BookLink({className = 'button', children}: {className?: string; children?: ReactNode}) {
   const pathname = usePathname() || '/';
+  if (pathname === '/fascia-soffit-repair') {
+    return <a className={className} href="#estimate">{children ?? <>Request a visit <span>↗</span></>}</a>;
+  }
   return <a className={className} href={bookUrlForPath(pathname)} target="_blank" rel="noopener noreferrer">{children ?? <>Book a visit <span>↗</span></>}</a>;
 }

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 const base=process.env.TEST_URL||'http://127.0.0.1:3000';
-const paths=['/','/gutter-cleaning','/gutter-guards','/gutter-repair','/soft-wash','/membership','/realtors','/about','/contact','/lp/gutter-cleaning','/lp/gutter-guards','/lp/chaffee-new-home','/privacy','/sms'];
+const paths=['/','/gutter-cleaning','/gutter-guards','/gutter-repair','/fascia-soffit-repair','/soft-wash','/membership','/realtors','/about','/contact','/lp/gutter-cleaning','/lp/gutter-guards','/lp/chaffee-new-home','/privacy','/sms'];
 for(const path of paths){const r=await fetch(base+path);assert.equal(r.status,200,path);const html=await r.text();assert.equal((html.match(/<h1[ >]/g)||[]).length,1,path+' one h1');assert(html.includes('rel="canonical"'),path+' canonical');if(path.startsWith('/lp/'))assert(html.includes('noindex'),path+' noindex');}
 assert.equal((await fetch(base+'/gutter-installation')).status,404);
 assert.equal((await fetch(base+'/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'})).status,400);
@@ -10,4 +10,11 @@ assert.equal((await result.json()).error,'Online requests are temporarily unavai
 const sitemap=await (await fetch(base+'/sitemap.xml')).text();
 for(const excluded of ['/lp/','/privacy','/sms'])assert(!sitemap.includes(excluded));
 assert((await (await fetch(base+'/robots.txt')).text()).includes('Disallow: /lp/'));
-console.log('Smoke checks passed: 14 pages, metadata, installation 404, invalid request and unconfigured delivery.');
+assert(sitemap.includes('/fascia-soffit-repair'));
+const fascia=await (await fetch(base+'/fascia-soffit-repair')).text();
+assert(fascia.includes('Fascia and Soffit Repair in Fort Smith'));
+assert(fascia.includes('facia'));
+assert(!fascia.includes('TODO'));
+assert(fascia.includes('FAQPage')&&fascia.includes('BreadcrumbList')&&fascia.includes('"@type":"Service"'));
+assert(!fascia.replaceAll('Chaffee Exteriors — Precision from the roofline down','').includes('—'));
+console.log('Smoke checks passed: 15 pages, metadata, installation 404, invalid request and unconfigured delivery.');

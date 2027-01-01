@@ -7,6 +7,7 @@ const services: [string, string, string][] = [
   ['Gutter Cleaning', '/gutter-cleaning', 'From $149'],
   ['Gutter Guards', '/gutter-guards', 'Micro-mesh, from $599'],
   ['Gutter Repair', '/gutter-repair', '$129 service call'],
+  ['Fascia & Soffit Repair', '/fascia-soffit-repair', 'Quoted after we see the wood'],
   ['Soft Wash', '/soft-wash', 'House wash from $299'],
   ['Holiday Lights', '/holiday-lights', '$399 install and takedown'],
   ['Porch Decorating', '/porch-decorating', '$249, one holiday'],
