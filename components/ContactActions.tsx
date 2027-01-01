@@ -11,5 +11,6 @@ export default function ContactActions(){
    const win=window as typeof window&{dataLayer?:unknown[]};(win.dataLayer??=[]).push(detail);window.dispatchEvent(new CustomEvent(name,{detail}));
   };document.addEventListener('click',track);return()=>document.removeEventListener('click',track);
  },[pathname]);
- return <div className="mobile-bar" aria-label="Quick contact"><a href={site.PHONE_HREF}>Call</a><a href={bookUrlForPath(pathname || '/')} target="_blank" rel="noopener noreferrer">Book</a></div>;
+ const fascia=pathname==='/fascia-soffit-repair';
+ return <div className="mobile-bar" aria-label="Quick contact"><a href={site.PHONE_HREF}>Call</a>{fascia?<a href="#estimate">Request</a>:<a href={bookUrlForPath(pathname || '/')} target="_blank" rel="noopener noreferrer">Book</a>}</div>;
 }
