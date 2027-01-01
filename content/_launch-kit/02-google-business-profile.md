@@ -30,7 +30,7 @@ Business facts used throughout: Chaffee Exteriors · https://chaffeeexteriors.co
 > Full clean-out of leaves, pine needles, and debris by hand and by blower, with downspout flush-checks and a photo report. 1-story homes $149–$229, 2-story $199–$299, 3-story $299–$399 (+$20–$60 larger homes). Serving Fort Smith, Van Buren, Alma, Greenwood, and Barling.
 
 **Gutter Guards (micro-mesh, existing gutters) — from $599**
-> Premium micro-mesh guards fitted to your existing gutters — no replacing gutters you don't need replaced. Priced by the foot and shown up front before work starts. Most installations run $599–$1,999. Keeps pine needles and leaf grit out year-round.
+> Micro-mesh guards for your existing gutters start at $599. We price by the foot and give you the total before work starts. The mesh helps keep pine needles and leaf grit out.
 
 **Gutter Repair — from $129 service call**
 > Fix leaks, sagging runs, loose hangers, bad pitch, separated joints, and downspout problems. The $129 service call covers diagnosis and minor fixes on the spot; larger repairs quoted in writing before any work begins.
@@ -69,7 +69,7 @@ Photo idea: Split before/after of a gutter channel — packed debris on the left
 CTA: Get your free quote at https://chaffeeexteriors.com/lp/gutter-cleaning
 
 **Week 4 — Guards, without the sales seminar**
-Text: Micro-mesh gutter guards on your EXISTING gutters, priced by the foot, with the number shown up front. No three-hour kitchen-table pitch, no "today only" discount. Just a fair price and a clean install. Most guard jobs run $599–$1,999.
+Text: Micro-mesh gutter guards on your EXISTING gutters, priced by the foot, with the number shown up front. No three-hour kitchen-table pitch, no "today only" discount. Just a fair price and a clean install. Guards start at $599.
 Photo idea: Close-up of micro-mesh guard on a gutter with water sheeting through, leaves on top.
 CTA: See how guards work at https://chaffeeexteriors.com/lp/gutter-guards
 
@@ -111,7 +111,7 @@ CTA: Book at https://chaffeeexteriors.com/lp/gutter-cleaning
 
 2. **Q: Do you install new seamless gutters?** — A: Not yet — we focus on cleaning, guards on your existing gutters, and repairs. If your gutters need full replacement, we'll tell you honestly and point you in the right direction.
 
-3. **Q: How much do gutter guards cost?** — A: Our micro-mesh guards start at $599 and are priced by the foot — $12 per linear foot for one story, $14 for two, $16 for three. Most installations run $599–$1,999, and you get the number in writing up front, no in-home sales pitch. Details: https://chaffeeexteriors.com/lp/gutter-guards.
+3. **Q: How much do gutter guards cost?** Our micro-mesh guards start at $599. We charge $12 per linear foot for one story, $14 for two, and $16 for three. You get the price in writing up front. Details: https://chaffeeexteriors.com/lp/gutter-guards.
 
 4. **Q: What areas do you serve?** — A: All of Fort Smith — including Chaffee Crossing (72916), Southside and Fianna Hills (72908), Eastside and Massard (72903), and Northside (72901) — plus Van Buren, Alma, Greenwood, and Barling.
 

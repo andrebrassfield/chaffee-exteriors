@@ -34,4 +34,4 @@ Free 15-minute gutter check for new Chaffee Crossing homes — pitch, hangers, d
 
 ---
 
-*Rule checks on this piece: no prohibited claims, no competitor names, no fake urgency, no job implied over $1,999, single CTA block (site + phone), [REVIEW PLACEHOLDER] reserved for real agent testimonials once they exist.*
+*Rule checks on this piece: no prohibited claims, no competitor names, no fake urgency, single CTA block (site + phone), [REVIEW PLACEHOLDER] reserved for real agent testimonials once they exist.*
