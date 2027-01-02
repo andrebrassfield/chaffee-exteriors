@@ -1,6 +1,6 @@
 # 04 — 30 Days of Short-Form Video (phone-shot, DRAFT)
 
-Every script is shootable on Dre's phone in one take at a real job. All follow the kit rules: no prohibited claims, no competitor names, no fake urgency, one CTA per video (spoken + end card). Format: vertical 9:16, 15–45 seconds. Every video ends with end card: "chaffeeexteriors.com · (479) 492-4232".
+Every script is shootable on Dre's phone in one take at a real job. All follow the kit rules: no prohibited claims, no competitor names, no fake urgency, no job implied over $1,999, one CTA per video (spoken + end card). Format: vertical 9:16, 15–45 seconds. Every video ends with end card: "chaffeeexteriors.com · (479) 492-4232".
 
 **Tracking convention for this file:** any caption or profile-link URL uses `?utm_source=social&utm_medium=organic_social&utm_campaign=launch` (swap `utm_source` to `instagram`, `facebook`, or `tiktok` when posting per-platform so channel reporting stays clean). The spoken end-card URL and on-screen text stay clean — they are display, not links.
 
@@ -71,7 +71,7 @@ Hashtag set rotates from this pool (use 4–6 per video, always including #forts
 - **Hook:** "This gutter was cleaned in March. Here's what grew back by July — no guards."
 - **Shots:** Same-house return visit (reveal) → gutter with fresh seedlings → side-by-side with guarded neighbor gutter (clean).
 - **On-screen text:** "No guards: 4 months" / "With guards: clean"
-- **VO:** "Same street, same trees. One gutter guarded, one not. Guards start at $599. We price by the foot and give you the total in writing up front."
+- **VO:** "Same street, same trees. One gutter guarded, one not. Guards from $599 — most installations $599 to $1,999, price in writing up front."
 - **Caption:** The cleanest comparison there is: guarded vs. unguarded on the same block. #gutterguards #fortsmith #homemaintenance
 
 ### Day 10
@@ -152,15 +152,15 @@ Hashtag set rotates from this pool (use 4–6 per video, always including #forts
 ### Day 19
 - **Hook:** "Pine needles vs. micro-mesh. Place your bets."
 - **Shots:** Handful of pine needles dropped on guard → hose rinse → needles slide off, water flows through.
-- **On-screen text:** "Micro-mesh" / "Water in. Needles out." / "Guards from $599"
-- **VO:** "Water flows through the fine mesh while needles stay on top. Guards start at $599."
+- **On-screen text:** "Micro-mesh" / "Water in. Needles out." / "Most installs $599–$1,999"
+- **VO:** "The mesh holes are fine enough that needles can't get in — water sheets through, debris sheds off the top. Guards from $599, most installations $599 to $1,999."
 - **Caption:** The demo we do at every guard quote. #gutterguards #fortsmith #homemaintenance
 
 ### Day 20
 - **Hook:** "You don't need new gutters for guards. Watch."
 - **Shots:** Existing gutter close-up → guard fitted on top → secure → wide finished run.
 - **On-screen text:** "YOUR gutters" / "+ micro-mesh" / "No replacement needed"
-- **VO:** "If your gutters are structurally sound, they stay. We fit the mesh to what you have. We measure your gutters and quote by the foot."
+- **VO:** "If your gutters are structurally sound, they stay. We fit the mesh to what you have. That's most installations $599 to $1,999."
 - **Caption:** Guards on existing gutters — the upgrade without the replacement. #gutterguards #fortsmith #homemaintenance
 
 ### Day 21
@@ -223,8 +223,8 @@ Hashtag set rotates from this pool (use 4–6 per video, always including #forts
 ### Day 28
 - **Hook:** "What gutter guards cost — the full breakdown."
 - **Shots:** Whiteboard: $12/$14/$16 per foot by story → example house math → mesh close-up.
-- **On-screen text:** "$12/ft 1-story" / "$14/ft 2-story" / "$16/ft 3-story" / "Guards from $599"
-- **VO:** "Twelve dollars a foot for one story, fourteen for two, sixteen for three. There is a $599 minimum, and you get the total in writing before we touch a ladder."
+- **On-screen text:** "$12/ft 1-story" / "$14/ft 2-story" / "$16/ft 3-story" / "Most installs $599–$1,999"
+- **VO:** "Twelve dollars a foot for one story, fourteen for two, sixteen for three. Most installations land between $599 and $1,999 — and you get the total in writing before we touch a ladder."
 - **Caption:** The whole pricing formula in one video. #gutterguards #fortsmith #transparency
 
 ### Day 29

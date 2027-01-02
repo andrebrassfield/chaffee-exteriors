@@ -37,7 +37,7 @@ Brand system for all three pieces:
 > - Whether guards make sense for your tree cover
 >
 > *(Ember label, JetBrains Mono)* PRICES IF YOU WANT WORK DONE — NEVER A SURPRISE:
-> CLEANING FROM $149 · GUARDS FROM $599 · REPAIRS FROM $129
+> CLEANING FROM $149 · GUARDS $599–$1,999 · REPAIRS FROM $129
 >
 > **(479) 492-4232** *(Archivo Bold, large)*
 > chaffeeexteriors.com/?utm_source=doorknocker&utm_medium=print&utm_campaign=launch
@@ -87,6 +87,6 @@ Front only, readable at 40 mph:
 - ✅ No prohibited claims (licensed/insured/certified/etc.)
 - ✅ No competitor names
 - ✅ No fake urgency ("free check" is an offer, not a countdown — no expiry date printed)
-- ✅ The hanger uses starting prices for cleaning, guards, and repairs.
+- ✅ No job implied over $1,999 (highest number anywhere: $1,999 cap language on hanger back)
 - ✅ One dominant CTA per piece (hanger: URL front / phone back; sign: phone only; magnet: phone + URL lockup as one block)
 - ✅ Prices match the approved draft sheet in 01-pricing-check.md exactly
