@@ -16,9 +16,9 @@ node tests/smoke.mjs
 ```
 
 ## Pricing and flags
-Edit **`lib/pricing.json`**, the file imported by `lib/pricing.ts`. Its cleaning/house/roof arrays are story rows and home-size columns; guards use per-foot rates. The older `config/pricing.json` is retained but is not used by the application.
+Edit **`lib/pricing.json`**, the file imported by `lib/pricing.ts`. Its cleaning/house/roof arrays are story rows and home-size columns; guards use per-foot rates. The older `config/pricing.json` is retained but is not used by the application. Neither pricing file nor the cap calculation was modified in the launch polish.
 
-Draft pricing approvals are an owner responsibility. The estimator applies its existing minimums and ±10% range. It shows a numeric range for priceable jobs. Invalid inputs and inspection-only services such as gutter repair, roof work, and fascia and soffit repair return “Custom quote needed.” Rebuild after editing prices. Static starting-price copy in `content/pages.ts` and `app/page.tsx` must also be checked when changing rates.
+Draft pricing approvals are an owner responsibility. The estimator applies its existing minimums and ±10% range. While `LICENSED=false`, an upper range above $1,999 becomes “Custom quote needed” with no numeric range. Do not split a project to evade the cap. Rebuild after editing prices. Static starting-price copy in `content/pages.ts` and `app/page.tsx` must also be checked when changing rates.
 
 `lib/site.config.ts` controls phone display, telephone href, schema phone, email, service areas, hours, legal details, and flags. Change the three phone representations together. `LICENSED` controls the installation page and footer license details; `INSURED` enables the corresponding footer claim; `WASH_RECLAIM` is reserved and no reclaim claim is currently rendered. Only enable factual claims after documentation is available. Opening hours remain an empty placeholder; fill confirmed hours before launch.
 

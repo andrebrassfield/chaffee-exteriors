@@ -128,6 +128,7 @@ export default function FasciaSoffitPage() {
           <span className="eyebrow">PUBLISHED AVERAGES</span>
           <h2 style={{marginTop: 20}}>{page.costs.heading}</h2>
           <p style={{marginTop: 20, maxWidth: '62ch'}}>{page.costs.intro}</p>
+          <p style={{marginTop: 16, maxWidth: '62ch'}}>{page.costs.residentialCap}</p>
           <div className="grid-two" style={{marginTop: 36}}>
             {page.costs.figures.map((figure) => (
               <div className="panel" key={figure.title}>

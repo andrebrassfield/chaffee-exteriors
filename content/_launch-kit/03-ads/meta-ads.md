@@ -1,6 +1,6 @@
 # 03 — Meta (Facebook/Instagram) Ads — DRAFT for Dre's approval
 
-Nothing here is published. All copy follows the kit rules: no prohibited claims, no competitor names, no fake urgency, one CTA per ad.
+Nothing here is published. All copy follows the kit rules: no prohibited claims, no competitor names, no fake urgency, no job implied over $1,999, one CTA per ad.
 
 **Campaign structure:** 3 campaigns, one per landing page. Objective: Leads (website conversions or lead forms — decide once the Meta pixel/CAPI is set up). Placement: Advantage+ with manual creative control; Reels + Feed primary.
 
@@ -59,7 +59,7 @@ Nothing here is published. All copy follows the kit rules: no prohibited claims,
 5. "The 3-hour kitchen-table pitch? We don't do that."
 
 ### Primary texts (≤125 characters)
-1. "Micro-mesh guards on your existing gutters. From $599 and priced by the foot. Get the total in writing up front. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(221 incl. UTM URL, Feed only)*
+1. "Micro-mesh guards on your existing gutters. Most installations $599–$1,999, priced by the foot, shown up front. No sales seminar. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(238 incl. UTM URL: Feed only)*
 2. "Guards from $599. We put the number in writing before any work starts — that's the whole pitch. Fort Smith owned and operated. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(235 incl. UTM URL — Feed only)*
 3. "Tired of cleaning gutters twice a year? Micro-mesh guards keep them flowing — installed on the gutters you already have. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(229 incl. UTM URL — Feed only)*
 
@@ -73,7 +73,7 @@ Nothing here is published. All copy follows the kit rules: no prohibited claims,
 |---|---|---|---|
 | 0–2s | Macro: micro-mesh surface, water beading through | "Pine needles can't beat this." | "This is micro-mesh — and pine needles can't beat it." |
 | 2–7s | Rinse shot: water sheeting through guard, leaves on top | "Installed on YOUR gutters" | "It goes on the gutters you already have. No replacing what doesn't need replacing." |
-| 7–11s | Hand holding a simple written quote | "Guards from $599" | "Guards start at $599. You get the price in writing up front." |
+| 7–11s | Hand holding a simple written quote | "Most installations $599–$1,999" | "Most installations run $599 to $1,999: and you get the number in writing, up front." |
 | 11–15s | Finished install, wide shot of house | "chaffeeexteriors.com/lp/gutter-guards" | "Chaffee Exteriors, Fort Smith owned. See how it works at our website." |
 
 ### 30s video script
@@ -82,7 +82,7 @@ Nothing here is published. All copy follows the kit rules: no prohibited claims,
 | 0–3s | Dre at a kitchen table mock scene, then standing up — "let's skip this part" energy | "No 3-hour sales pitch." | "Some companies want three hours at your kitchen table. We'd rather show you the mesh and the price." |
 | 3–9s | Macro shots: mesh texture, water passing through, needles stopped on top | "Micro-mesh. Water in, debris out." | "Micro-mesh lets water in and keeps leaves, needles, and grit out — year-round." |
 | 9–15s | Install sequence on an existing gutter: measure, fit, secure | "Goes on existing gutters" | "It installs on the gutters you already own. If your gutters are solid, they stay." |
-| 15–21s | Written quote close-up, then Dre handing it over | "From $599, priced by the foot" | "Guards start at $599. We price by the foot and give you the total in writing before we start." |
+| 15–21s | Written quote close-up, then Dre handing it over | "Most installations $599–$1,999" | "Most installations run $599 to $1,999, priced by the foot. You get the number in writing before we start." |
 | 21–26s | Guard under hose spray, water flowing clean | "Fort Smith owned" | "We're Fort Smith owned. When you call, a local person answers." |
 | 26–30s | Logo card | "(479) 492-4232 · chaffeeexteriors.com" | "Get your up-front price — call or visit chaffeeexteriors.com." |
 

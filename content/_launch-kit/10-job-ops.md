@@ -1,6 +1,6 @@
 # 10 — Job Ops: From Booking to Review (DRAFT for Dre)
 
-Do the work safely, price it from the approved sheet, take photos, and ask for an honest review.
+The operating manual for every job. One goal throughout: do it safely, price it from the approved sheet, keep every residential job ≤ $1,999, leave with photos and an honest review ask.
 
 ---
 
@@ -28,17 +28,19 @@ START: What does the customer actually want?
 │
 ├─ Gutter cleaning?
 │   └─ Stories: 1 ($149–$229) / 2 ($199–$299) / 3 ($299–$399) / larger home (+$20–$60)
-│      └─ Confirm the scope and give the customer the price in writing.
+│      └─ Total ≤ $1,999? YES → quote it.
 │
 ├─ Guards on existing gutters?
 │   └─ Measure linear feet × $12/$14/$16 (1/2/3 story), $599 min.
-│      └─ Give the customer the measured scope and price in writing.
+│      └─ ≤ $1,999? YES → quote in writing.
+│      └─ > $1,999? → "NOT OFFERED YET" + referral. Keep the project whole.
 │
 ├─ Repair?
 │   └─ $129 service call covers diagnosis + minor fixes on the spot.
-│      └─ Repair beyond minor? Give the customer a written quote after diagnosis.
+│      └─ Repair beyond minor? → quote in writing after diagnosis. Total job (call + repair)
+│         still ≤ $1,999 → do it. Anything that would exceed → "NOT OFFERED YET" + referral.
 │
-├─ House soft wash? → from $299, most homes $299–$749.
+├─ House soft wash? → from $299, most homes $299–$749. House wash alone won't exceed the cap.
 │
 ├─ Roof soft wash?
 │   └─ 1–2 story → $399–$749 band, quote from sheet.
@@ -46,14 +48,15 @@ START: What does the customer actually want?
 │      I'll have him call you before we schedule." Never improvise a 3-story number.
 │
 ├─ COMBINATIONS (roof + guards, wash + guards, whole-home everything)?
-│   └─ Confirm the scope and give the customer a written quote that itemizes each service.
+│   └─ Add the pieces. Total ≤ $1,999 → one quote, one invoice.
+│   └─ Total > $1,999 → "NOT OFFERED YET" for the package as scoped. Refer the whole project.
 │
 └─ New gutters / seamless / full replacement / multi-building / commercial-heavy?
    └─ "NOT OFFERED YET" + honest referral. Log as PRIORITY CALLBACK (09 §4).
 ```
 
-**For work outside the service list**
-> "We don't offer that service right now. Here's who I'd call."
+**The exact sentence for "not offered yet":**
+> "That's a bigger project than what we take on right now, and I'd rather tell you that honestly than quote it wrong. Here's who I'd call."
 
 ## 3. Before/after photo protocol (feeds the 04-video calendar)
 
@@ -103,4 +106,4 @@ If yes: log name + preferred season + service in the membership list, first text
 
 ---
 
-**Ops rule checks:** prices from the approved sheet · written quotes for the agreed scope · photos protocol feeds 04 · review ask honest and incentive-free · membership pitch is exactly three sentences, once per customer.
+**Ops rule checks:** prices only from the approved sheet · every residential job ≤ $1,999 with the decision tree above · "not offered yet" said honestly, never worked around by invoice-splitting · photos protocol feeds 04 · review ask honest and incentive-free · membership pitch is exactly three sentences, once per customer.

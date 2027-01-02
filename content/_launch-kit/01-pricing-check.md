@@ -2,7 +2,7 @@
 
 **Prepared for:** Dre, Chaffee Exteriors (draft for approval — nothing published)
 **Date researched:** September 28, 2026
-**Rule 1 reminder:** Whole-home seamless gutter installation is outside the service list.
+**Rule 1 reminder:** No single residential job may be priced or implied over **$1,999**, and no whole-home seamless gutter installation may be offered. All recommendations below are checked against that cap.
 
 ---
 
@@ -39,16 +39,16 @@
 
 ---
 
-## Pricing recommendations
+## Recommendations (all compliant with the $1,999 cap)
 
 ### 1. Gutter cleaning — draft: from $149 → **KEEP $149**
 Local Fort Smith market starts at $136 (GreenPal) and averages $150–$275. At $0.66/linear ft × ~200 ft, a typical local cleaning runs ~$132–$275. $149 is a competitive, credible "from" price that sits right at market. No change.
 - Note for ads: say "1-story $149–$229, 2-story $199–$299, 3-story $299–$399 (+$20–$60 larger homes)" — the tiers sit inside GreenPal's and ProMatcher's local bands. Short form for ads/headlines: "From $149." Sources: rows 1–3.
 
-### 2. Micro-mesh gutter guards ($599 minimum, $12/$14/$16 per linear foot for 1/2/3 stories). **KEEP RATES**
+### 2. Micro-mesh gutter guards (draft): from $599; $12/$14/$16 per linear ft (1/2/3 stories) → **KEEP RATES, ADD A CAP DISCLOSURE: compliance flag below**
 Installed micro-mesh nationally runs $6–$13/ft (HomeAdvisor, Bob Vila) with premium branded one-piece systems at $15–$45/ft (HomeAdvisor). Chaffee's $12–$16/ft positions as mid-to-premium against generic installs but well under the national gutter-guard companies' typical quotes — which supports the positioning line "up-front pricing, no in-home pitch." $12/ft is defensible for quality micro-mesh; fine to keep.
 
-Measure the gutter runs and apply the per-foot rate for the story count and the $599 minimum. Give the customer the total in writing before work begins.
+> ⚠️ **COMPLIANCE FLAG (Rule 1):** At $12/ft, any home over ~166 linear ft (about $1,999) exceeds the cap. At $16/ft, the cap hits at ~125 ft. A typical 200-ft Fort Smith home at $12/ft = **$2,400: over the cap.** Action: (a) refer projects over $1,999 to a licensed contractor and keep each project whole; (b) in public copy, say "most guard installations $599–$1,999" rather than quoting per-foot totals; (c) the $599 minimum is fine (~50 ft at $12/ft).
 
 ### 3. Gutter repair service call — draft: $129 → **KEEP $129 (slightly under market — a feature, not a bug)**
 Angi's 2026 data puts gutter repair at $120–$900, average $390, with individual fixes (leaks, re-pitch) at $80–$250. A $129 service call that includes diagnosis plus minor fixes is at the low end — good for the "no-pressure, fair price" positioning and strong for ads. If the $129 includes the first ~30 minutes of labor, margins still work against Angi's $80–$140 leak-repair band. No change.
@@ -56,9 +56,9 @@ Angi's 2026 data puts gutter repair at $120–$900, average $390, with individua
 ### 4. House soft wash — draft: from $299 → **KEEP $299**
 Market band is $250–$800 for a 1–2 story house wash (Housecall Pro 2026; HomeAdvisor $250–$1,000). $299 is an attractive "from" price that leaves full room to quote typical 2,000 sq ft homes at $400–$600 (consistent with $0.35–$0.50/sq ft soft-wash rates). No change.
 
-### 5. Roof soft wash (draft starting price). **KEEP $399**
+### 5. Roof soft wash (draft): from $399 → **KEEP $399, WATCH THE CAP ON LARGE ROOFS**
 National average is $514 (Thumbtack), range $365–$723; $0.30–$0.75/sq ft (CrewNest, QuoteIQ). $399 as a "from" price is at the low end — attractive in ads. 
-Draft public copy: "Most one- and two-story roofs $399–$749. Three-story and very large roofs by quote."
+> ⚠️ **COMPLIANCE FLAG (Rule 1):** At $0.60–$0.75/sq ft, a 2,700+ sq ft roof can exceed $1,999. Cap roof wash quotes at $1,999; 3-story and very large roofs are "by quote" in public copy. Public copy: "most one- and two-story roofs $399–$749; 3-story by quote": never publish $1,099.
 
 ---
 
@@ -67,19 +67,19 @@ Draft public copy: "Most one- and two-story roofs $399–$749. Three-story and v
 | Service | Draft | Verdict | Market band found |
 |---|---|---|---|
 | Gutter cleaning | from $149 | ✅ On market | $136–$275 local typical |
-| Guards (per ft) | $12/$14/$16 | ✅ Positioned well | $6–$13 generic; $15–$45 branded systems |
+| Guards (per ft) | $12/$14/$16 | ✅ Positioned well; cap totals at $1,999 | $6–$13 generic; $15–$45 branded systems |
 | Repair service call | $129 | ✅ Slightly low = good positioning | $120–$900 total jobs; fixes $80–$250 |
 | House soft wash | from $299 | ✅ Competitive | $250–$800 typical |
-| Roof soft wash | from $399 | ✅ Competitive; individually quote large roofs | $365–$723 national; $0.30–$0.75/sq ft |
+| Roof soft wash | from $399 | ✅ Competitive; cap large roofs | $365–$723 national; $0.30–$0.75/sq ft |
 
-**No draft price is clearly out of range for this market.**
+**No draft price is clearly out of range for this market.** Keep the rates and refer any residential project that would exceed $1,999.
 
 ---
 
 ## Suggested public price language (compliant, for reuse across the kit)
 
 - "Gutter cleaning from $149 — 1-story $149–$229, 2-story $199–$299, 3-story $299–$399 (+$20–$60 larger homes)."
-- "Micro-mesh gutter guards start at $599. We price by the foot and give you the total in writing up front."
+- "Micro-mesh gutter guards from $599: most installations $599–$1,999, priced by the foot with the number shown up front."
 - "Gutter repair from a $129 service call."
 - "House soft wash from $299 — most homes $299–$749."
 - "Roof soft wash from $399 — most one- and two-story roofs $399–$749; 3-story by quote."
