@@ -1,3 +1,6 @@
+const residentialCap =
+  'While licensing is pending, Chaffee takes residential jobs up to $1,999, and bigger replacements get a referral.';
+
 export const fasciaSoffit = {
   slug: 'fascia-soffit-repair',
   path: '/fascia-soffit-repair',
@@ -20,6 +23,7 @@ export const fasciaSoffit = {
     heading: 'What fascia and soffit repair costs',
     intro:
       'Every figure in this section is a published average from a third-party source, not a quote from Chaffee Exteriors. A free inspection gives the real price for your roofline.',
+    residentialCap,
     figures: [
       {
         title: 'Arkansas typical repair',
@@ -70,7 +74,7 @@ export const fasciaSoffit = {
     ],
     [
       'What does fascia and soffit repair cost?',
-      'A published average for fascia and soffit repair in Arkansas is about $1,485, with a range of about $664 to $2,009, according to the Koira state estimate. That figure is a published average, not a quote. A free inspection gives the real price.',
+      'A published average for fascia and soffit repair in Arkansas is about $1,485, with a range of about $664 to $2,009, according to the Koira state estimate. That figure is a published average, not a quote. A free inspection gives the real price. ' + residentialCap,
     ],
     [
       'Do you have reviews or job photos for this work?',

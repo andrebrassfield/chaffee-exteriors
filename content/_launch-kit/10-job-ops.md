@@ -28,15 +28,12 @@ START: What does the customer actually want?
 │
 ├─ Gutter cleaning?
 │   └─ Stories: 1 ($149–$229) / 2 ($199–$299) / 3 ($299–$399) / larger home (+$20–$60)
-│      └─ Total ≤ $1,999? YES → quote it. (Cleaning alone will never hit the cap — quote and go.)
+│      └─ Total ≤ $1,999? YES → quote it.
 │
 ├─ Guards on existing gutters?
 │   └─ Measure linear feet × $12/$14/$16 (1/2/3 story), $599 min.
 │      └─ ≤ $1,999? YES → quote in writing.
-│      └─ > $1,999? → "NOT OFFERED YET": explain honestly — the job exceeds what we can
-│         take on right now; offer: (a) guard the highest-debris runs now within budget,
-│         as a clearly separate project the customer chooses, or (b) referral. NEVER split
-│         one home's guard job into multiple invoices to sneak under the cap.
+│      └─ > $1,999? → "NOT OFFERED YET" + referral. Keep the project whole.
 │
 ├─ Repair?
 │   └─ $129 service call covers diagnosis + minor fixes on the spot.
@@ -52,10 +49,7 @@ START: What does the customer actually want?
 │
 ├─ COMBINATIONS (roof + guards, wash + guards, whole-home everything)?
 │   └─ Add the pieces. Total ≤ $1,999 → one quote, one invoice.
-│   └─ Total > $1,999 → "NOT OFFERED YET" for the package as scoped. Offer to phase by
-│      service type (wash now, guards next month) — customer's choice, separate jobs,
-│      separate invoices, each quoted on its own sheet. NEVER one job split into
-│      multiple invoices, and never pressure the phase-up.
+│   └─ Total > $1,999 → "NOT OFFERED YET" for the package as scoped. Refer the whole project.
 │
 └─ New gutters / seamless / full replacement / multi-building / commercial-heavy?
    └─ "NOT OFFERED YET" + honest referral. Log as PRIORITY CALLBACK (09 §4).

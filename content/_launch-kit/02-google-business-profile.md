@@ -30,7 +30,7 @@ Business facts used throughout: Chaffee Exteriors · https://chaffeeexteriors.co
 > Full clean-out of leaves, pine needles, and debris by hand and by blower, with downspout flush-checks and a photo report. 1-story homes $149–$229, 2-story $199–$299, 3-story $299–$399 (+$20–$60 larger homes). Serving Fort Smith, Van Buren, Alma, Greenwood, and Barling.
 
 **Gutter Guards (micro-mesh, existing gutters) — from $599**
-> Premium micro-mesh guards fitted to your existing gutters — no replacing gutters you don't need replaced. Priced by the foot and shown up front before work starts. Most installations run $599–$1,999. Keeps pine needles and leaf grit out year-round.
+> Premium micro-mesh guards fitted to your existing gutters: no replacing gutters you don't need replaced. Priced by the foot and shown up front before work starts. Most installations run $599–$1,999. Keeps pine needles and leaf grit out year-round.
 
 **Gutter Repair — from $129 service call**
 > Fix leaks, sagging runs, loose hangers, bad pitch, separated joints, and downspout problems. The $129 service call covers diagnosis and minor fixes on the spot; larger repairs quoted in writing before any work begins.
@@ -111,7 +111,7 @@ CTA: Book at https://chaffeeexteriors.com/lp/gutter-cleaning
 
 2. **Q: Do you install new seamless gutters?** — A: Not yet — we focus on cleaning, guards on your existing gutters, and repairs. If your gutters need full replacement, we'll tell you honestly and point you in the right direction.
 
-3. **Q: How much do gutter guards cost?** — A: Our micro-mesh guards start at $599 and are priced by the foot — $12 per linear foot for one story, $14 for two, $16 for three. Most installations run $599–$1,999, and you get the number in writing up front, no in-home sales pitch. Details: https://chaffeeexteriors.com/lp/gutter-guards.
+3. **Q: How much do gutter guards cost?** A: Our micro-mesh guards start at $599 and are priced by the foot at $12 per linear foot for one story, $14 for two, $16 for three. Most installations run $599–$1,999, and you get the number in writing up front, no in-home sales pitch. Details: https://chaffeeexteriors.com/lp/gutter-guards.
 
 4. **Q: What areas do you serve?** — A: All of Fort Smith — including Chaffee Crossing (72916), Southside and Fianna Hills (72908), Eastside and Massard (72903), and Northside (72901) — plus Van Buren, Alma, Greenwood, and Barling.
 

@@ -59,7 +59,7 @@ Nothing here is published. All copy follows the kit rules: no prohibited claims,
 5. "The 3-hour kitchen-table pitch? We don't do that."
 
 ### Primary texts (≤125 characters)
-1. "Micro-mesh guards on your existing gutters. Most installations $599–$1,999, priced by the foot, shown up front. No sales seminar. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(238 incl. UTM URL — Feed only)*
+1. "Micro-mesh guards on your existing gutters. Most installations $599–$1,999, priced by the foot, shown up front. No sales seminar. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(238 incl. UTM URL: Feed only)*
 2. "Guards from $599. We put the number in writing before any work starts — that's the whole pitch. Fort Smith owned and operated. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(235 incl. UTM URL — Feed only)*
 3. "Tired of cleaning gutters twice a year? Micro-mesh guards keep them flowing — installed on the gutters you already have. https://chaffeeexteriors.com/lp/gutter-guards?utm_source=facebook&utm_medium=paid_social&utm_campaign=launch" *(229 incl. UTM URL — Feed only)*
 
@@ -73,7 +73,7 @@ Nothing here is published. All copy follows the kit rules: no prohibited claims,
 |---|---|---|---|
 | 0–2s | Macro: micro-mesh surface, water beading through | "Pine needles can't beat this." | "This is micro-mesh — and pine needles can't beat it." |
 | 2–7s | Rinse shot: water sheeting through guard, leaves on top | "Installed on YOUR gutters" | "It goes on the gutters you already have. No replacing what doesn't need replacing." |
-| 7–11s | Hand holding a simple written quote | "Most installations $599–$1,999" | "Most installations run $599 to $1,999 — and you get the number in writing, up front." |
+| 7–11s | Hand holding a simple written quote | "Most installations $599–$1,999" | "Most installations run $599 to $1,999: and you get the number in writing, up front." |
 | 11–15s | Finished install, wide shot of house | "chaffeeexteriors.com/lp/gutter-guards" | "Chaffee Exteriors, Fort Smith owned. See how it works at our website." |
 
 ### 30s video script

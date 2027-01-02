@@ -1,6 +1,6 @@
 # 09 — AI Receptionist Call Script (DRAFT for Dre / Arkansas Automated)
 
-Purpose: every call answered the same way, prices quoted only from the approved sheet, anything over $1,999 routed to Dre as a callback — never quoted. Tone: warm, local, unhurried.
+Purpose: every call answered the same way, prices quoted only from the approved sheet, anything over $1,999 routed to Dre as a callback: never quoted. Tone: warm, local, unhurried.
 
 ---
 
@@ -40,14 +40,14 @@ If the caller asks for Dre directly: "Dre's on a job right now, but I can help y
 
 **Commercial:** "Commercial work is quoted per job — I'll have Dre call you back with a written quote."
 
-## 4. Routing rule — anything that sounds like more than $1,999
+## 4. Routing rule: anything that sounds like more than $1,999
 
 Trigger phrases: whole-home gutter replacement, new gutters / seamless gutters, "replace all my gutters," gutter removal, large roof wash **plus** guards together, multi-building work, anything the assistant can't confidently price inside the sheet.
 
 Response (never give a number):
-> "That sounds like it may be a bigger project than our standard services, and we want to make sure you get an honest answer. I'm going to have Dre call you back personally — he can look at it and tell you exactly what's involved. Can I get the best number and a good time?"
+> "That sounds like it may be a bigger project than our standard services, and we want to make sure you get an honest answer. I'm going to have Dre call you back personally: he can look at it and tell you exactly what's involved. Can I get the best number and a good time?"
 
-Log it as **PRIORITY CALLBACK — POSSIBLE OVER-CAP** and text Dre immediately. Dre either quotes it (if it's actually under $1,999) or tells the customer honestly: "That's not a job we offer yet — here's who I'd call."
+Log it as **PRIORITY CALLBACK: POSSIBLE OVER-CAP** and text Dre immediately. Dre either quotes it (if it's $1,999 or less) or tells the customer honestly: "That's not a job we offer yet: here's who I'd call."
 
 ## 5. Hard questions
 
@@ -63,7 +63,7 @@ Log it as **PRIORITY CALLBACK — POSSIBLE OVER-CAP** and text Dre immediately. 
 > "Same-day isn't something we can promise — Dre's usually on a job. I can usually get you the next available slot, which right now is [slot]. If it's urgent — like water pouring into your house — tell me exactly what's happening and I'll flag it for Dre right away."
 
 **"How much for the whole house?" (guards + roof + wash bundled)**
-> Price each piece from the sheet, then: "If the total comes out above what we can take on as one job, Dre will tell you straight and we can talk about what order makes sense."
+> For a project that may exceed $1,999, take a priority callback without quoting a total or suggesting separate invoices.
 
 **Price shoppers / "just want a ballpark":** give the sheet range once, then offer to book the on-site confirm. Don't negotiate, don't discount.
 

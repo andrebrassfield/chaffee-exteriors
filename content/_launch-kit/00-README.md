@@ -23,7 +23,7 @@ Prepared for Dre. Everything in this folder is a **draft** — nothing has been 
 ## This week's action order (updated)
 
 1. **Confirm the approved price sheet is live everywhere** — owner-supplied sheet (matches the website estimator) applied across all files; 08/09/10 were written to it directly. *(15 min to re-read 01)*
-2. **Load the receptionist script (09) into Arkansas Automated** — including the >$1,999 routing rule and the licensed/insured deflection. *(30 min)*
+2. **Load the receptionist script (09) into Arkansas Automated**, including the >$1,999 routing rule and the licensed/insured deflection. *(30 min)*
 3. **Start the 14-day plan (08) on the next weekday** — order hangers, send the 15 network texts, join and read rules of the 6 groups. *(Day 1 = 2 hours)*
 4. **Set up the 10-job-ops (10) job card + photo protocol** — the photo flow feeds the 04 video calendar, so the first jobs double as content shoots. *(45 min)*
 5. **GBP live using 02** — categories (Gutter cleaning service + Pressure washing service only), paste the description, add the 7 services; shots #1–5 the same afternoon. *(90 min)*
@@ -75,7 +75,7 @@ Applied the owner-approved sheet across every file. What changed:
 
 1. **Cleaning prices** — all "most homes $149–$275" variants (11 occurrences across 01, 02, 03, 04, 05, 07) replaced with the story tiers: **1-story $149–$229, 2-story $199–$299, 3-story $299–$399 (+$20–$60 larger homes)**. Ads/headlines use short form "From $149". Google RSA headlines "Most Homes $149-$275" ×2 replaced.
 2. **House soft wash** — all "$299–$699" → **$299–$749** (6 files).
-3. **Roof soft wash** — all "$399–$1,099" → **"most one- and two-story roofs $399–$749; 3-story by quote"** (7 occurrences). $1,099 no longer appears anywhere; 01's Rule 1 flag rewritten so 3-story/large roofs route to "by quote."
+3. **Roof soft wash**: all "$399–$1,099" → **"most one- and two-story roofs $399–$749; 3-story by quote"** (7 occurrences). $1,099 no longer appears anywhere; 01's Rule 1 flag rewritten so 3-story/large roofs route to "by quote."
 4. **Repair pricing** — removed "usually well under $500" (chaffee-new-home article); $129 service call + written quote after diagnosis is now the only repair pricing anywhere.
 5. **Rainfall** — every "48 inches" / "nearly 48" → **"about 47 inches a year"** (14 occurrences across 01, 02, 03, 04, 07); the two U.S.-average comparisons deleted; GBP description re-verified at 741 chars after the change.
 6. **Competitor price claims** — removed "National gutter-guard companies will quote you $4,000+" (meta-ads hook, replaced with a process-contrast hook) and the "$15 to $45 per linear foot / several thousand dollars" claims (gutter-guards article); process contrast (no long presentation, price in writing) kept without competitor numbers. 01's sourced market-research table (HomeAdvisor/Bob Vila bands) intentionally retained as internal research with citations — not public copy.
